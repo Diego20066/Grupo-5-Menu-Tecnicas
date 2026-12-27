@@ -80,13 +80,14 @@ Seleccione una opción:`);
       case "4":
         eliminarUltimoVoto();
         break;
+      case null: // Cancelar equivale a salir
       case "5":
         alert("Saliendo del sistema...");
         break;
       default:
         alert("Opción no válida, intente de nuevo.");
     }
-  } while (opcion !== "5");
+  } while (opcion !== "5" && opcion !== null);
 }
 
 menu();
